@@ -1,13 +1,6 @@
 #### Olá! Eu sou André Rauber 🎈
 
-#### 🔫 Web developer
-
-📚 I'm studying backend now and I'm focused on nodejs.
-
-🔮 I Want to become one exellent programmer.
-
-
-### Here are my Skills 
+### Skills 
 [![Nodejs](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)](https://github.com/Rauberrr/nodejs-project)
 [![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://github.com/Rauberrr/nodejs-project)
 [![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/Rauberrr/projectX)
@@ -20,10 +13,4 @@
 
 #### Social
 
-[![Whats](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5549998148995)
-
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrerauber2006@gmail.com)
-
-##
-#### Main Repository
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=rauberrr&repo=login-shop)](https://github.com/rauberrr/login-shop)
