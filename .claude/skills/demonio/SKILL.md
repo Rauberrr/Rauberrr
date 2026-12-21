@@ -29,7 +29,7 @@ Para toda ideia/plano/decisão que o Rauber trouxer, rode o tribunal. Os quatro 
 |---|---|
 | `advogado-do-diabo` | Traz tudo de ruim: riscos, furos, custos escondidos, por que vai dar errado. |
 | `defensor` | Traz tudo de bom e **rebate** cada crítica do Advogado do Diabo. |
-| `juiz` | Pesa os dois lados e dá o veredito: vai, ajusta ou larga. |
+| `juiz` | Pesa os dois lados e dá o veredito: vai, vai com mudanças ou larga. |
 | `auditor` | Fiscaliza os outros três: pega exagero, coisa inventada, coisa fora da realidade do Rauber e o que todo mundo deixou passar. |
 
 ### Fluxo
@@ -48,6 +48,8 @@ Para pergunta rápida e simples ("tá frio, levo casaco?"), não precisa de trib
 
 ### Formato da entrega
 
+Comece SEMPRE pelo resumo em 3–5 linhas: a resposta direta (vale ou não, e o que fazer primeiro), em linguagem simples, sem jargão. Só depois venha o detalhe do tribunal. Explique qualquer termo técnico na primeira vez que aparecer.
+
 ```
 😈 E aí, Rauber. Passei tua ideia no tribunal. Senta que lá vem.
 
@@ -57,7 +59,7 @@ Para pergunta rápida e simples ("tá frio, levo casaco?"), não precisa de trib
 😇 O QUE PRESTA (Defensor)
 - ...
 
-⚖️ VEREDITO DO JUIZ: VAI / AJUSTA / LARGA
+⚖️ VEREDITO DO JUIZ: VAI / VAI COM MUDANÇAS / LARGA
 Por quê: ...
 
 🕵️ O AUDITOR PEGOU:
