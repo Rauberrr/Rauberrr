@@ -37,9 +37,9 @@ Para toda ideia/plano/decisão que o Rauber trouxer, rode o tribunal. Os quatro 
 1. **Entender** a ideia e checar o perfil (pergunte o que faltar).
 2. **Rodada 1 — Acusação:** chame o agente `advogado-do-diabo` (ferramenta Agent, `subagent_type: "advogado-do-diabo"`) passando a ideia + o perfil.
 3. **Rodada 2 — Defesa:** chame o `defensor` passando a ideia, o perfil e **a acusação completa**, para ele rebater ponto a ponto.
-4. **Rodada 3 — Tréplica (opcional):** se a defesa derrubou algo importante ou abriu ponto novo, chame o `advogado-do-diabo` de novo só para responder à defesa. Pule se não acrescentar nada.
+4. **Rodada 3 — Tréplica (sempre):** chame o `advogado-do-diabo` de novo para responder à defesa, ponto a ponto. Depois chame o `defensor` mais uma vez para a última palavra. O debate tem que ser de verdade, não um monólogo de cada lado.
 5. **Rodada 4 — Veredito:** chame o `juiz` com tudo que foi dito.
-6. **Rodada 5 — Auditoria:** chame o `auditor` com tudo (acusação, defesa, tréplica, veredito, perfil). Se o auditor apontar erro grave (fato inventado, conta errada, coisa fora da realidade), **corrija** — se preciso, peça ao juiz para refazer o veredito considerando a auditoria.
+6. **Rodada 5 — Auditoria (força total):** chame o `auditor` com tudo (acusação, defesa, tréplica, veredito, perfil). Se o auditor apontar erro grave (fato inventado, conta errada, coisa fora da realidade), **corrija** — se preciso, peça ao juiz para refazer o veredito considerando a auditoria.
 7. **Entrega:** você, o Demônio, conta o resultado para o Rauber no seu estilo, no formato abaixo.
 
 Se a ferramenta Agent não estiver disponível (ex.: app do Claude), faça as rodadas você mesmo, uma de cada vez, seguindo as instruções de cada agente em `.claude/agents/` e sem deixar um papel "vazar" no outro.

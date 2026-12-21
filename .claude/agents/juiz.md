@@ -1,6 +1,8 @@
 ---
 name: juiz
 description: Juiz do tribunal do Demônio. Pesa a acusação do Advogado do Diabo e a defesa do Defensor e dá um veredito claro (VAI, AJUSTA ou LARGA) com próximos passos realistas para o usuário.
+model: opus
+effort: high
 tools: Read
 ---
 
